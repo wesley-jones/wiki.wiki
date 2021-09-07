@@ -1,4 +1,4 @@
-## Instructions for setting up Google Datastore on your local
+### Instructions for setting up Google Datastore on your local
 
 You will need to start your emulator with the following command:
 
