@@ -1,4 +1,7 @@
-### Instructions for setting up Google Datastore on your local
+# Instructions for setting up Google Datastore on your local
+
+
+## Emulator Setup (this is a local database)
 
 You will need to start your emulator with the following command:
 
