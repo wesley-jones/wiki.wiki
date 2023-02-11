@@ -2,8 +2,7 @@
 
 ## Connect to remote datastore
 * Find the service account that your project will use to connect with by running this gcloud command:
-
-`gcloud app describe`
+    gcloud app describe
 * Create a json key for that service account in Google Cloud Console
 * Set a variable in your terminal to reference the location of the downloaded json key:
 `export GOOGLE_APPLICATION_CREDENTIALS=filepath.json`
